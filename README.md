@@ -133,6 +133,8 @@ streamlit run app.py
 ```
 
 
+video link :https://drive.google.com/drive/folders/1bhANNrnNTMAgEW5swodiRx41caiDml1y?usp=sharing
+
 
 * **Hallucinations:** While the Retrieval-Augmented Generation (RAG) architecture heavily restricts the LLM to answering from the provided context, RAG does *not* completely eliminate hallucinations. The model may occasionally misinterpret the provided chunks.
 * **Accuracy:** The quality of the Hybrid Search heavily relies on the chunk size (500 characters) and the RRF constant (`k=60`). These hyperparameters can be tuned further for better precision.
