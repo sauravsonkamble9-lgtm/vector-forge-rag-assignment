@@ -59,7 +59,7 @@ CAMPUS_AI/
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repo-url>
+   git clone <https://github.com/sauravsonkamble9-lgtm/vector-forge-rag-assignment>
    cd CAMPUS_AI
    ```
 
@@ -79,7 +79,7 @@ CAMPUS_AI/
    ```env
    gemini_key=YOUR_GEMINI_API_KEY
    ```
-   > ⚠️ **IMPORTANT:** Never commit your `.env` file to GitHub. Ensure it is added to your `.gitignore` file to protect your API keys.
+
 
 5. **Initialize the Database:**
    Run the retriever script once to parse the PDF, generate embeddings, and create the ChromaDB collection:
@@ -132,17 +132,7 @@ streamlit run app.py
 }
 ```
 
-## Screenshots
 
-*(Replace these placeholders with actual screenshots of your running app)*
-
-![Frontend UI - Asking a question](placeholder_frontend_ui.png)
-*Streamlit interface showing the search modes.*
-
-![Frontend UI - Viewing Sources](placeholder_sources.png)
-*Viewing retrieved context chunks directly in the UI.*
-
-## Limitations / Notes
 
 * **Hallucinations:** While the Retrieval-Augmented Generation (RAG) architecture heavily restricts the LLM to answering from the provided context, RAG does *not* completely eliminate hallucinations. The model may occasionally misinterpret the provided chunks.
 * **Accuracy:** The quality of the Hybrid Search heavily relies on the chunk size (500 characters) and the RRF constant (`k=60`). These hyperparameters can be tuned further for better precision.
